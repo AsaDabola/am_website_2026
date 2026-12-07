@@ -4,7 +4,7 @@ import SiteImage from "@/components/ui/SiteImage";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Button from "@/components/ui/Button";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import GetInvolvedSubNav from "@/components/get-involved/GetInvolvedSubNav";
 import DonateForm from "@/components/get-involved/DonateForm";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
@@ -27,7 +27,8 @@ export default async function DonatePage() {
 
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/get-involved/donate"
         crumbs={[
           { label: "Home", href: "/" },
           { label: "Get Involved", href: "/get-involved" },

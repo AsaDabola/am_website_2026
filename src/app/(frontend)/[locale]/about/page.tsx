@@ -3,7 +3,7 @@ import SiteImage from "@/components/ui/SiteImage";
 import { getTranslations } from "@/i18n/content";
 import TenantLink from "@/components/layout/TenantLink";
 import Container from "@/components/ui/Container";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import AboutSubNav from "@/components/about/AboutSubNav";
 import PullQuote from "@/components/about/PullQuote";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
@@ -120,7 +120,8 @@ export default async function WhoWeArePage() {
       {/* The design puts the section tabs directly under the site header,
           above the hero image, rather than below it. */}
       <AboutSubNav active="/about" />
-      <AboutHero
+      <PageHero
+        route="/about"
         title={t("heroTitle")}
         backgroundImage="/images/about-hero-cross.webp"
         size="tall"
@@ -172,7 +173,7 @@ export default async function WhoWeArePage() {
             </div>
           ))}
         </div>
-      </AboutHero>
+      </PageHero>
 
       <PageBody route="/about">
       <article className="bg-white py-20">

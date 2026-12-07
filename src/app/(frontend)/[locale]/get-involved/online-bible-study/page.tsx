@@ -4,7 +4,7 @@ import { getTranslations } from "@/i18n/content";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Button from "@/components/ui/Button";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import GetInvolvedSubNav from "@/components/get-involved/GetInvolvedSubNav";
 import EventsAndTestimonials from "@/components/sections/EventsAndTestimonials";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
@@ -30,7 +30,8 @@ export default async function OnlineBibleStudyPage() {
 
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/get-involved/online-bible-study"
         crumbs={[
           { label: "Home", href: "/" },
           { label: tHeader("getInvolved"), href: "/get-involved" },

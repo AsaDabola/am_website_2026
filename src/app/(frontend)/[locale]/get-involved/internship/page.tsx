@@ -3,7 +3,7 @@ import { getTranslations } from "@/i18n/content";
 import SiteImage from "@/components/ui/SiteImage";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import GetInvolvedSubNav from "@/components/get-involved/GetInvolvedSubNav";
 import InternshipApplicationForm from "@/components/get-involved/InternshipApplicationForm";
 import EventsAndTestimonials from "@/components/sections/EventsAndTestimonials";
@@ -52,7 +52,8 @@ export default async function InternshipPage() {
 
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/get-involved/internship"
         crumbs={[
           { label: "Home", href: "/" },
           { label: tHeader("getInvolved"), href: "/get-involved" },

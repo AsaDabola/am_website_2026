@@ -4,7 +4,7 @@ import SiteImage from "@/components/ui/SiteImage";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import Button from "@/components/ui/Button";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import GetInvolvedSubNav from "@/components/get-involved/GetInvolvedSubNav";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
 import Newsletter from "@/components/sections/Newsletter";
@@ -67,7 +67,8 @@ export default async function BibleTeacherTrainingPage() {
 
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/get-involved/bible-teacher-training"
         crumbs={[
           { label: "Home", href: "/" },
           { label: tHeader("getInvolved"), href: "/get-involved" },

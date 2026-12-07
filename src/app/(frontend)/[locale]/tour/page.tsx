@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import CampusTourMap from "@/components/tour/CampusTourMap";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
 import Newsletter from "@/components/sections/Newsletter";
@@ -18,7 +18,8 @@ export const metadata: Metadata = {
 export default function CampusTourPage() {
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/tour"
         crumbs={[{ label: "Home", href: "/" }, { label: "Campus Tour" }]}
         title="Campus Tour"
         subtitle="A walk around the AM campus in Trenton, New Jersey — select a marker, or a building below, to see photos and learn what happens inside."

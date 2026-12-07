@@ -9,7 +9,7 @@ import {
   PaletteIcon,
   HeartIcon,
 } from "@/components/ui/icons";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import GetInvolvedSubNav from "@/components/get-involved/GetInvolvedSubNav";
 import VolunteerApplicationForm from "@/components/get-involved/VolunteerApplicationForm";
 import EventsAndTestimonials from "@/components/sections/EventsAndTestimonials";
@@ -69,7 +69,8 @@ export default async function VolunteerPage() {
 
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/get-involved/volunteer"
         crumbs={[
           { label: "Home", href: "/" },
           { label: tHeader("getInvolved"), href: "/get-involved" },

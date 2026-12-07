@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Container from "@/components/ui/Container";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import AboutSubNav from "@/components/about/AboutSubNav";
 import PullQuote from "@/components/about/PullQuote";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
@@ -58,7 +58,8 @@ function SummaryList({ items }: { items: { term: string; detail: ReactNode }[] }
 export default function MissionStatementPage() {
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/about/mission"
         crumbs={[
           { label: "Home", href: "/" },
           { label: "About", href: "/about" },

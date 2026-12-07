@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations } from "@/i18n/content";
 import SiteImage from "@/components/ui/SiteImage";
 import Container from "@/components/ui/Container";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import GetInvolvedSubNav from "@/components/get-involved/GetInvolvedSubNav";
 import WeekendPhotoStrip from "@/components/get-involved/WeekendPhotoStrip";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
@@ -80,7 +80,8 @@ export default async function GroupActivitiesPage() {
 
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/get-involved/group-activities"
         crumbs={[
           { label: "Home", href: "/" },
           { label: tHeader("getInvolved"), href: "/get-involved" },

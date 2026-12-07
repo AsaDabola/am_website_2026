@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Container from "@/components/ui/Container";
 import HistoryTimeline from "@/components/about/HistoryTimeline";
 import Eyebrow from "@/components/ui/Eyebrow";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import AboutSubNav from "@/components/about/AboutSubNav";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
 import Newsletter from "@/components/sections/Newsletter";
@@ -95,7 +95,8 @@ const timeline = [
 export default function HistoryPage() {
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/about/history"
         crumbs={[
           { label: "Home", href: "/" },
           { label: "About", href: "/about" },

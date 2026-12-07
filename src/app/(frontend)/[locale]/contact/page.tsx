@@ -3,7 +3,7 @@ import { getTranslations } from "@/i18n/content";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
 import TenantLink from "@/components/layout/TenantLink";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import ContactForm from "@/components/contact/ContactForm";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
 import Newsletter from "@/components/sections/Newsletter";
@@ -24,7 +24,8 @@ export default async function ContactPage() {
 
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/contact"
         crumbs={[{ label: "Home", href: "/" }, { label: "Contact Us" }]}
         title="Contact Us"
         subtitle={t("tagline")}

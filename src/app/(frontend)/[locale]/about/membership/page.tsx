@@ -4,7 +4,7 @@ import { getTranslations } from "@/i18n/content";
 import TenantLink from "@/components/layout/TenantLink";
 import Container from "@/components/ui/Container";
 import { ArrowRightIcon } from "@/components/ui/icons";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import AboutSubNav from "@/components/about/AboutSubNav";
 import PullQuote from "@/components/about/PullQuote";
 import MembershipApplicationForm from "@/components/about/MembershipApplicationForm";
@@ -100,7 +100,8 @@ export default async function MembershipPage() {
           so it takes the deeper wash — the design darkens the bottom of this
           frame hard, and without it the outlined title all but vanishes into
           the grass. */}
-      <AboutHero
+      <PageHero
+        route="/about/membership"
         title="Membership"
         backgroundImage="/images/membership-hero.webp"
         size="tall"
@@ -126,7 +127,7 @@ export default async function MembershipPage() {
             </div>
           ))}
         </div>
-      </AboutHero>
+      </PageHero>
       <AboutSubNav active="/about/membership" />
 
       {/* Unlike Mission statement and Statement of faith, this design does not

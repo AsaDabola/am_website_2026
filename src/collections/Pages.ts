@@ -112,12 +112,28 @@ export const Pages: CollectionConfig = {
     },
     {
       name: "hero",
-      admin: { condition: (data) => data?.builtIn !== true },
       type: "group",
+      // Shown on a built-in page too, which it was not before. The body of
+      // those pages has been editable for a while; the banner was three string
+      // literals in a .tsx file, and it is the part an editor reaches for
+      // first. The columns already existed — the field was only hidden — so
+      // this needed no migration. See lib/pageHero.ts.
+      admin: {
+        description:
+          "The banner at the top of the page. Each field is optional and stands on its own: fill one in to change it, leave it empty to keep the page as designed, and clear it again to put the design back.",
+      },
       fields: [
-        { name: "heading", type: "text" },
-        { name: "subheading", type: "text" },
-        { name: "image", type: "upload", relationTo: "media" },
+        { name: "heading", type: "text", admin: { description: "The large title." } },
+        { name: "subheading", type: "text", admin: { description: "The line underneath it." } },
+        {
+          name: "image",
+          type: "upload",
+          relationTo: "media",
+          admin: {
+            description:
+              "The photograph behind it. A wide picture — the banner is roughly 2:1 and crops the top and bottom of anything taller.",
+          },
+        },
       ],
     },
     {

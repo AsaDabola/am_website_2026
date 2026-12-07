@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "@/i18n/content";
 import Container from "@/components/ui/Container";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import GetInvolvedSubNav from "@/components/get-involved/GetInvolvedSubNav";
 import ChapterAffiliationForm from "@/components/get-involved/ChapterAffiliationForm";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
@@ -26,7 +26,8 @@ export default async function ChapterAffiliationPage() {
     <>
       {/* Section tabs sit above the hero, matching the other pages. */}
       <GetInvolvedSubNav active="/get-involved/chapter-affiliation" />
-      <AboutHero
+      <PageHero
+        route="/get-involved/chapter-affiliation"
         crumbs={[
           { label: "Home", href: "/" },
           { label: tHeader("getInvolved"), href: "/get-involved" },

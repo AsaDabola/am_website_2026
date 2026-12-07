@@ -3,7 +3,7 @@ import { getTranslations } from "@/i18n/content";
 import SiteImage from "@/components/ui/SiteImage";
 import Container from "@/components/ui/Container";
 import Eyebrow from "@/components/ui/Eyebrow";
-import AboutHero from "@/components/about/AboutHero";
+import PageHero from "@/components/pages/PageHero";
 import PartnerWithUs from "@/components/sections/PartnerWithUs";
 import Newsletter from "@/components/sections/Newsletter";
 import PageBody from "@/components/pages/PageBody";
@@ -88,7 +88,8 @@ export default async function AdministrationPage() {
 
   return (
     <>
-      <AboutHero
+      <PageHero
+        route="/what-we-do/administration"
         crumbs={[
           { label: "Home", href: "/" },
           { label: tHeader("whatWeDo") },
